@@ -21,10 +21,8 @@ Lead mobile engineer with 8 years in **Flutter, React Native and Swift**. I buil
 - [swift#93374](https://github.com/swiftlang/swift/pull/93374): don't link libc++abi statically into the Android runtime
 - [swift#94061](https://github.com/swiftlang/swift/pull/94061): build the Runtime module for Android
 - [swift-corelibs-libdispatch#977](https://github.com/swiftlang/swift-corelibs-libdispatch/pull/977): handle EPOLLERR like EPOLLHUP on Linux and Android
-
-**Less Foundation in packages**
-
-- [Swinject#595](https://github.com/Swinject/Swinject/pull/595): use FoundationEssentials when available.
+- [swift-android-native#37](https://github.com/swift-android-sdk/swift-android-native/pull/37): read the main queue eventfd before draining it
+- [swift-testing#2041](https://github.com/swiftlang/swift-testing/pull/2041): document how to run tests on an Android emulator
 
 **Foundation**
 
@@ -34,6 +32,7 @@ Lead mobile engineer with 8 years in **Flutter, React Native and Swift**. I buil
 
 **Less Foundation in packages**
 
+- [Swinject#595](https://github.com/Swinject/Swinject/pull/595): use FoundationEssentials when available
 - [Factory#391](https://github.com/hmlongco/Factory/pull/391): use FoundationEssentials on Linux and Android
 - [swift-nio-extras#331](https://github.com/apple/swift-nio-extras/pull/331): remove an unused Foundation import from NIOCertificateHelpers
 - [swift-metrics#251](https://github.com/apple/swift-metrics/pull/251): use FoundationEssentials in MetricsTestKit
